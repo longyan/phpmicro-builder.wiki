@@ -12,7 +12,7 @@ Add steps like below at your workflows
           githubtoken: ${{ secrets.GITHUB_TOKEN }}
           # comma splited extensions to enable
           exts: swoole
-          # args used in make.sh
+          # args used in make.sh, see wiki page "make.sh reference"
           args: -ext,bz2
           # build workdir, micro will be generated here as micro.sfx
           # dependencies sources will be downloaded here
