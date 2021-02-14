@@ -41,7 +41,7 @@ Add steps like below at your workflows
 
 ## Action inputs and outputs
 
-see (TODO: fill this) page
+see {Action reference}(Action-reference) page
 
 ## Use a cache
 
