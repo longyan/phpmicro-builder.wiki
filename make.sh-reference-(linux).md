@@ -20,6 +20,10 @@ Use "ext" scope for enable/disable extensions
 
 "-" ext meaning disable extension, for example, if we want disable bz2, use `-ext,bz2`
 
+### Third-party extension supported
+
+TODO: fill this
+
 ## dep scope
 
 Same like ext scope, but most deps needs additional option "srcfile", srcfile should be located in builddir.
@@ -27,6 +31,10 @@ Same like ext scope, but most deps needs additional option "srcfile", srcfile sh
 "+" dep meaning enable library dependency, for example, if we want enable libressl, use `+dep,libressl,srcfile=libressl-3.3.1.tar.gz`
 
 "-" dep meaning disable library dependency, for example, if we want disable libressl, use `-dep,libressl`
+
+### Library dependencies supported
+
+TODO: fill this
 
 ## def scope
 
