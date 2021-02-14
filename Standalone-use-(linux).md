@@ -51,7 +51,7 @@ EOF
 
 5.Start making
 
-For make.sh usage, see (TODO: fill this) page.
+For make.sh usage, see ([make.sh reference (linux)](make.sh-reference-(linux))) page.
 
 ```bash
 # at builder dir
